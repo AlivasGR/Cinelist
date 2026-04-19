@@ -1,0 +1,3244 @@
+{
+  "version": 1,
+  "total_films": 365,
+  "weeks": [
+    {
+      "number": 1,
+      "title": "Birth of Cinema as Art (Silent Foundations)",
+      "films": [
+        {
+          "day": 1,
+          "title": "The Cabinet of Dr. Caligari",
+          "year": 1920,
+          "director": "Robert Wiene",
+          "country": "Germany",
+          "recognition": "Foundational German Expressionism; BFI 100."
+        },
+        {
+          "day": 2,
+          "title": "Nosferatu",
+          "year": 1922,
+          "director": "F. W. Murnau",
+          "country": "Germany",
+          "recognition": "First vampire masterpiece; Criterion canon."
+        },
+        {
+          "day": 3,
+          "title": "Battleship Potemkin",
+          "year": 1925,
+          "director": "Sergei Eisenstein",
+          "country": "USSR",
+          "recognition": "Montage theory's monument; S&S Top 100."
+        },
+        {
+          "day": 4,
+          "title": "The General",
+          "year": 1926,
+          "director": "Buster Keaton",
+          "country": "US",
+          "recognition": "Peak silent comedy; AFI Top 20 comedies."
+        },
+        {
+          "day": 5,
+          "title": "Metropolis",
+          "year": 1927,
+          "director": "Fritz Lang",
+          "country": "Germany",
+          "recognition": "Sci-fi blueprint; UNESCO Memory of the World."
+        },
+        {
+          "day": 6,
+          "title": "Sunrise: A Song of Two Humans",
+          "year": 1927,
+          "director": "F. W. Murnau",
+          "country": "US",
+          "recognition": "First \"Unique Artistic Production\" Oscar; S&S Top 10 (2012)."
+        },
+        {
+          "day": 7,
+          "title": "The Passion of Joan of Arc",
+          "year": 1928,
+          "director": "Carl Th. Dreyer",
+          "country": "France",
+          "recognition": "Perennial S&S Top 25; Criterion canon."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Hitchcock's Universe",
+      "films": [
+        {
+          "day": 8,
+          "title": "Shadow of a Doubt",
+          "year": 1943,
+          "director": "Alfred Hitchcock",
+          "country": "UK/US",
+          "recognition": "Hitchcock's own favorite; National Film Registry."
+        },
+        {
+          "day": 9,
+          "title": "Notorious",
+          "year": 1946,
+          "director": "Alfred Hitchcock",
+          "country": "US",
+          "recognition": "AFI Top 100 Thrillers; his most romantic."
+        },
+        {
+          "day": 10,
+          "title": "Rear Window",
+          "year": 1954,
+          "director": "Alfred Hitchcock",
+          "country": "US",
+          "recognition": "AFI Top 100; voyeurism perfected."
+        },
+        {
+          "day": 11,
+          "title": "Vertigo",
+          "year": 1958,
+          "director": "Alfred Hitchcock",
+          "country": "US",
+          "recognition": "S&S #1 (2012), #2 (2022) — for many polls, the greatest film ever made."
+        },
+        {
+          "day": 12,
+          "title": "North by Northwest",
+          "year": 1959,
+          "director": "Alfred Hitchcock",
+          "country": "US",
+          "recognition": "AFI Top 10 mystery; the blueprint chase thriller."
+        },
+        {
+          "day": 13,
+          "title": "Psycho",
+          "year": 1960,
+          "director": "Alfred Hitchcock",
+          "country": "US",
+          "recognition": "AFI Top 100; redefined horror permanently."
+        },
+        {
+          "day": 14,
+          "title": "The 39 Steps",
+          "year": 1935,
+          "director": "Alfred Hitchcock",
+          "country": "UK",
+          "recognition": "BFI Top 100 British films; his pre-Hollywood peak."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Italian Neorealism & Postwar Italy",
+      "films": [
+        {
+          "day": 15,
+          "title": "Rome, Open City",
+          "year": 1945,
+          "director": "Roberto Rossellini",
+          "country": "Italy",
+          "recognition": "The movement's defining work; Cannes Grand Prize 1946."
+        },
+        {
+          "day": 16,
+          "title": "Bicycle Thieves",
+          "year": 1948,
+          "director": "Vittorio De Sica",
+          "country": "Italy",
+          "recognition": "Honorary Oscar 1950; S&S Top 50."
+        },
+        {
+          "day": 17,
+          "title": "Umberto D.",
+          "year": 1952,
+          "director": "Vittorio De Sica",
+          "country": "Italy",
+          "recognition": "Neorealism's quietest, most tragic peak."
+        },
+        {
+          "day": 18,
+          "title": "La Strada",
+          "year": 1954,
+          "director": "Federico Fellini",
+          "country": "Italy",
+          "recognition": "First Best Foreign Language Oscar (1957)."
+        },
+        {
+          "day": 19,
+          "title": "La Dolce Vita",
+          "year": 1960,
+          "director": "Federico Fellini",
+          "country": "Italy",
+          "recognition": "Palme d'Or 1960; coined \"paparazzi.\""
+        },
+        {
+          "day": 20,
+          "title": "Il Sorpasso",
+          "year": 1962,
+          "director": "Dino Risi",
+          "country": "Italy",
+          "recognition": "Hidden masterpiece of *commedia all'italiana*."
+        },
+        {
+          "day": 21,
+          "title": "The Battle of Algiers",
+          "year": 1966,
+          "director": "Gillo Pontecorvo",
+          "country": "Italy/Algeria",
+          "recognition": "Golden Lion 1966; studied at the Pentagon."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "French New Wave Essentials",
+      "films": [
+        {
+          "day": 22,
+          "title": "The 400 Blows",
+          "year": 1959,
+          "director": "François Truffaut",
+          "country": "France",
+          "recognition": "Cannes Best Director 1959; movement's emotional anchor."
+        },
+        {
+          "day": 23,
+          "title": "Breathless",
+          "year": 1960,
+          "director": "Jean-Luc Godard",
+          "country": "France",
+          "recognition": "Berlin Silver Bear; reset cinematic grammar."
+        },
+        {
+          "day": 24,
+          "title": "Last Year at Marienbad",
+          "year": 1961,
+          "director": "Alain Resnais",
+          "country": "France",
+          "recognition": "Golden Lion 1961."
+        },
+        {
+          "day": 25,
+          "title": "Cléo from 5 to 7",
+          "year": 1962,
+          "director": "Agnès Varda",
+          "country": "France",
+          "recognition": "Foundational feminist real-time cinema."
+        },
+        {
+          "day": 26,
+          "title": "Jules and Jim",
+          "year": 1962,
+          "director": "François Truffaut",
+          "country": "France",
+          "recognition": "Criterion canon; perpetual S&S list."
+        },
+        {
+          "day": 27,
+          "title": "Pierrot le Fou",
+          "year": 1965,
+          "director": "Jean-Luc Godard",
+          "country": "France",
+          "recognition": "Pop-art apex of the wave."
+        },
+        {
+          "day": 28,
+          "title": "Le Samouraï",
+          "year": 1967,
+          "director": "Jean-Pierre Melville",
+          "country": "France",
+          "recognition": "The cool-noir template; cited by Mann, Jarmusch, Tarantino."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Japanese Golden Age (Kurosawa, Ozu, Mizoguchi)",
+      "films": [
+        {
+          "day": 29,
+          "title": "Rashomon",
+          "year": 1950,
+          "director": "Akira Kurosawa",
+          "country": "Japan",
+          "recognition": "Golden Lion 1951; introduced Japanese cinema to the West."
+        },
+        {
+          "day": 30,
+          "title": "Ikiru",
+          "year": 1952,
+          "director": "Akira Kurosawa",
+          "country": "Japan",
+          "recognition": "Cited as Kurosawa's quiet masterpiece; remade as *Living* (2022)."
+        },
+        {
+          "day": 31,
+          "title": "Tokyo Story",
+          "year": 1953,
+          "director": "Yasujirō Ozu",
+          "country": "Japan",
+          "recognition": "S&S Directors' Poll #1 (2012)."
+        },
+        {
+          "day": 32,
+          "title": "Ugetsu",
+          "year": 1953,
+          "director": "Kenji Mizoguchi",
+          "country": "Japan",
+          "recognition": "Silver Lion 1953; long-take master class."
+        },
+        {
+          "day": 33,
+          "title": "Sansho the Bailiff",
+          "year": 1954,
+          "director": "Kenji Mizoguchi",
+          "country": "Japan",
+          "recognition": "Silver Lion 1954."
+        },
+        {
+          "day": 34,
+          "title": "Seven Samurai",
+          "year": 1954,
+          "director": "Akira Kurosawa",
+          "country": "Japan",
+          "recognition": "S&S Top 25 perennial; structural template for the action genre."
+        },
+        {
+          "day": 35,
+          "title": "Yojimbo",
+          "year": 1961,
+          "director": "Akira Kurosawa",
+          "country": "Japan",
+          "recognition": "Cannes Best Actor; basis for *A Fistful of Dollars*."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Hollywood Golden Age",
+      "films": [
+        {
+          "day": 36,
+          "title": "Citizen Kane",
+          "year": 1941,
+          "director": "Orson Welles",
+          "country": "US",
+          "recognition": "Held S&S #1 from 1962–2002; AFI #1."
+        },
+        {
+          "day": 37,
+          "title": "Casablanca",
+          "year": 1942,
+          "director": "Michael Curtiz",
+          "country": "US",
+          "recognition": "Best Picture 1944; AFI Top 5."
+        },
+        {
+          "day": 38,
+          "title": "The Best Years of Our Lives",
+          "year": 1946,
+          "director": "William Wyler",
+          "country": "US",
+          "recognition": "Best Picture 1947; postwar emotional touchstone."
+        },
+        {
+          "day": 39,
+          "title": "Sunset Boulevard",
+          "year": 1950,
+          "director": "Billy Wilder",
+          "country": "US",
+          "recognition": "AFI Top 20; Hollywood's bleakest self-portrait."
+        },
+        {
+          "day": 40,
+          "title": "Singin' in the Rain",
+          "year": 1952,
+          "director": "Donen/Kelly",
+          "country": "US",
+          "recognition": "AFI #1 musical."
+        },
+        {
+          "day": 41,
+          "title": "The Searchers",
+          "year": 1956,
+          "director": "John Ford",
+          "country": "US",
+          "recognition": "S&S Top 100; influenced Scorsese, Spielberg, Lucas."
+        },
+        {
+          "day": 42,
+          "title": "Some Like It Hot",
+          "year": 1959,
+          "director": "Billy Wilder",
+          "country": "US",
+          "recognition": "AFI #1 comedy."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Film Noir & Its Heirs",
+      "films": [
+        {
+          "day": 43,
+          "title": "Double Indemnity",
+          "year": 1944,
+          "director": "Billy Wilder",
+          "country": "US",
+          "recognition": "The genre's foundational text; AFI Top 100."
+        },
+        {
+          "day": 44,
+          "title": "The Big Sleep",
+          "year": 1946,
+          "director": "Howard Hawks",
+          "country": "US",
+          "recognition": "Bogart-Bacall canon; National Film Registry."
+        },
+        {
+          "day": 45,
+          "title": "Out of the Past",
+          "year": 1947,
+          "director": "Jacques Tourneur",
+          "country": "US",
+          "recognition": "Critics' canonical noir; National Film Registry."
+        },
+        {
+          "day": 46,
+          "title": "The Third Man",
+          "year": 1949,
+          "director": "Carol Reed",
+          "country": "UK",
+          "recognition": "Palme d'Or 1949; BFI #1 British film."
+        },
+        {
+          "day": 47,
+          "title": "In a Lonely Place",
+          "year": 1950,
+          "director": "Nicholas Ray",
+          "country": "US",
+          "recognition": "Hidden noir gem; recently re-canonized in S&S 2022."
+        },
+        {
+          "day": 48,
+          "title": "Sweet Smell of Success",
+          "year": 1957,
+          "director": "Alexander Mackendrick",
+          "country": "US",
+          "recognition": "Underrated NYC noir; Criterion canon."
+        },
+        {
+          "day": 49,
+          "title": "Touch of Evil",
+          "year": 1958,
+          "director": "Orson Welles",
+          "country": "US",
+          "recognition": "End of classical noir; long-take legend."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Bergman & Nordic Existentialism",
+      "films": [
+        {
+          "day": 50,
+          "title": "Through a Glass Darkly",
+          "year": 1961,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "Best Foreign Oscar 1962; first of the chamber trilogy."
+        },
+        {
+          "day": 51,
+          "title": "The Seventh Seal",
+          "year": 1957,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "Cannes Special Jury Prize; Bergman's signature."
+        },
+        {
+          "day": 52,
+          "title": "Wild Strawberries",
+          "year": 1957,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "Berlin Golden Bear 1958."
+        },
+        {
+          "day": 53,
+          "title": "Persona",
+          "year": 1966,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "S&S Top 20 perennial; the existential ur-text."
+        },
+        {
+          "day": 54,
+          "title": "Cries and Whispers",
+          "year": 1972,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "Best Cinematography Oscar 1974."
+        },
+        {
+          "day": 55,
+          "title": "Scenes from a Marriage",
+          "year": 1973,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "Golden Globe Best Foreign; the relationship-drama prototype."
+        },
+        {
+          "day": 56,
+          "title": "Fanny and Alexander",
+          "year": 1982,
+          "director": "Ingmar Bergman",
+          "country": "Sweden",
+          "recognition": "4 Oscars including Best Foreign; Bergman's autobiographical summit."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Tarkovsky & Soviet Cinema",
+      "films": [
+        {
+          "day": 57,
+          "title": "The Cranes Are Flying",
+          "year": 1957,
+          "director": "Mikhail Kalatozov",
+          "country": "USSR",
+          "recognition": "Palme d'Or 1958."
+        },
+        {
+          "day": 58,
+          "title": "I Am Cuba",
+          "year": 1964,
+          "director": "Mikhail Kalatozov",
+          "country": "USSR/Cuba",
+          "recognition": "Cinematography legend; rediscovered by Scorsese & Coppola."
+        },
+        {
+          "day": 59,
+          "title": "Andrei Rublev",
+          "year": 1966,
+          "director": "Andrei Tarkovsky",
+          "country": "USSR",
+          "recognition": "S&S Top 100; defining historical-spiritual epic."
+        },
+        {
+          "day": 60,
+          "title": "Solaris",
+          "year": 1972,
+          "director": "Andrei Tarkovsky",
+          "country": "USSR",
+          "recognition": "Cannes Grand Prize 1972; sci-fi as inner space."
+        },
+        {
+          "day": 61,
+          "title": "Mirror",
+          "year": 1975,
+          "director": "Andrei Tarkovsky",
+          "country": "USSR",
+          "recognition": "Defining autobiographical art film; S&S Top 50."
+        },
+        {
+          "day": 62,
+          "title": "Stalker",
+          "year": 1979,
+          "director": "Andrei Tarkovsky",
+          "country": "USSR",
+          "recognition": "S&S Top 50; Criterion canon."
+        },
+        {
+          "day": 63,
+          "title": "Come and See",
+          "year": 1985,
+          "director": "Elem Klimov",
+          "country": "USSR/Belarus",
+          "recognition": "Routinely listed among the greatest war films ever made."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "New Hollywood Part I (1967–1976)",
+      "films": [
+        {
+          "day": 64,
+          "title": "Bonnie and Clyde",
+          "year": 1967,
+          "director": "Arthur Penn",
+          "country": "US",
+          "recognition": "The opening shot of New Hollywood; AFI Top 100."
+        },
+        {
+          "day": 65,
+          "title": "The Godfather",
+          "year": 1972,
+          "director": "F. F. Coppola",
+          "country": "US",
+          "recognition": "Best Picture 1973; AFI #2 / S&S Top 50."
+        },
+        {
+          "day": 66,
+          "title": "Mean Streets",
+          "year": 1973,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "National Film Registry; Scorsese's breakthrough."
+        },
+        {
+          "day": 67,
+          "title": "Chinatown",
+          "year": 1974,
+          "director": "Roman Polanski",
+          "country": "US",
+          "recognition": "AFI Top 20; the perfect screenplay."
+        },
+        {
+          "day": 68,
+          "title": "The Godfather Part II",
+          "year": 1974,
+          "director": "F. F. Coppola",
+          "country": "US",
+          "recognition": "Best Picture 1975; rare sequel-as-equal."
+        },
+        {
+          "day": 69,
+          "title": "Dog Day Afternoon",
+          "year": 1975,
+          "director": "Sidney Lumet",
+          "country": "US",
+          "recognition": "Best Original Screenplay Oscar 1976."
+        },
+        {
+          "day": 70,
+          "title": "Taxi Driver",
+          "year": 1976,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "Palme d'Or 1976; AFI Top 50."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "New Hollywood Part II",
+      "films": [
+        {
+          "day": 71,
+          "title": "The French Connection",
+          "year": 1971,
+          "director": "William Friedkin",
+          "country": "US",
+          "recognition": "Best Picture 1972."
+        },
+        {
+          "day": 72,
+          "title": "McCabe & Mrs. Miller",
+          "year": 1971,
+          "director": "Robert Altman",
+          "country": "US",
+          "recognition": "The anti-Western masterpiece; National Film Registry."
+        },
+        {
+          "day": 73,
+          "title": "The Conversation",
+          "year": 1974,
+          "director": "F. F. Coppola",
+          "country": "US",
+          "recognition": "Palme d'Or 1974; the lesser-seen Coppola summit."
+        },
+        {
+          "day": 74,
+          "title": "Nashville",
+          "year": 1975,
+          "director": "Robert Altman",
+          "country": "US",
+          "recognition": "NSFC Best Film; AFI Top 100."
+        },
+        {
+          "day": 75,
+          "title": "All the President's Men",
+          "year": 1976,
+          "director": "Alan J. Pakula",
+          "country": "US",
+          "recognition": "4 Oscars; the political-thriller standard."
+        },
+        {
+          "day": 76,
+          "title": "Network",
+          "year": 1976,
+          "director": "Sidney Lumet",
+          "country": "US",
+          "recognition": "4 acting nominations across 4 categories — historic."
+        },
+        {
+          "day": 77,
+          "title": "Apocalypse Now",
+          "year": 1979,
+          "director": "F. F. Coppola",
+          "country": "US",
+          "recognition": "Palme d'Or 1979."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Stanley Kubrick",
+      "films": [
+        {
+          "day": 78,
+          "title": "Paths of Glory",
+          "year": 1957,
+          "director": "Stanley Kubrick",
+          "country": "US",
+          "recognition": "The antiwar template; routinely on greatest-war-films lists."
+        },
+        {
+          "day": 79,
+          "title": "Dr. Strangelove",
+          "year": 1964,
+          "director": "Stanley Kubrick",
+          "country": "US",
+          "recognition": "AFI Top 5 comedy."
+        },
+        {
+          "day": 80,
+          "title": "2001: A Space Odyssey",
+          "year": 1968,
+          "director": "Stanley Kubrick",
+          "country": "US",
+          "recognition": "S&S Top 10; Best Visual Effects Oscar."
+        },
+        {
+          "day": 81,
+          "title": "A Clockwork Orange",
+          "year": 1971,
+          "director": "Stanley Kubrick",
+          "country": "UK",
+          "recognition": "Hugo Award; multiple Oscar nods."
+        },
+        {
+          "day": 82,
+          "title": "Barry Lyndon",
+          "year": 1975,
+          "director": "Stanley Kubrick",
+          "country": "UK",
+          "recognition": "4 Oscars including Cinematography; recently rediscovered as Kubrick's quietest masterwork."
+        },
+        {
+          "day": 83,
+          "title": "The Shining",
+          "year": 1980,
+          "director": "Stanley Kubrick",
+          "country": "US/UK",
+          "recognition": "Routinely listed among greatest horror films of all time."
+        },
+        {
+          "day": 84,
+          "title": "Eyes Wide Shut",
+          "year": 1999,
+          "director": "Stanley Kubrick",
+          "country": "US/UK",
+          "recognition": "Final film; reappraised as a late masterpiece."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "The Western Reimagined",
+      "films": [
+        {
+          "day": 85,
+          "title": "High Noon",
+          "year": 1952,
+          "director": "Fred Zinnemann",
+          "country": "US",
+          "recognition": "4 Oscars; AFI Top 30."
+        },
+        {
+          "day": 86,
+          "title": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "director": "Sergio Leone",
+          "country": "Italy",
+          "recognition": "Spaghetti Western canon; IMDb perennial top 10."
+        },
+        {
+          "day": 87,
+          "title": "Once Upon a Time in the West",
+          "year": 1968,
+          "director": "Sergio Leone",
+          "country": "Italy",
+          "recognition": "S&S list regular; the operatic Western."
+        },
+        {
+          "day": 88,
+          "title": "The Wild Bunch",
+          "year": 1969,
+          "director": "Sam Peckinpah",
+          "country": "US",
+          "recognition": "AFI Top 100; revolutionized screen violence."
+        },
+        {
+          "day": 89,
+          "title": "Unforgiven",
+          "year": 1992,
+          "director": "Clint Eastwood",
+          "country": "US",
+          "recognition": "Best Picture 1993."
+        },
+        {
+          "day": 90,
+          "title": "Dead Man",
+          "year": 1995,
+          "director": "Jim Jarmusch",
+          "country": "US",
+          "recognition": "Cited by S&S 2022 ballot voters; existential Western."
+        },
+        {
+          "day": 91,
+          "title": "The Assassination of Jesse James by the Coward Robert Ford",
+          "year": 2007,
+          "director": "Andrew Dominik",
+          "country": "US",
+          "recognition": "Modern hidden gem; Venice Best Actor."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Sci-Fi Across the Decades",
+      "films": [
+        {
+          "day": 92,
+          "title": "La Jetée",
+          "year": 1962,
+          "director": "Chris Marker",
+          "country": "France",
+          "recognition": "28-minute photo-roman that birthed *12 Monkeys*; Criterion canon."
+        },
+        {
+          "day": 93,
+          "title": "Alien",
+          "year": 1979,
+          "director": "Ridley Scott",
+          "country": "US/UK",
+          "recognition": "Best Visual Effects Oscar; AFI Top 10 sci-fi."
+        },
+        {
+          "day": 94,
+          "title": "Blade Runner",
+          "year": 1982,
+          "director": "Ridley Scott",
+          "country": "US",
+          "recognition": "AFI Top 10 sci-fi; *the* cyberpunk film."
+        },
+        {
+          "day": 95,
+          "title": "The Thing",
+          "year": 1982,
+          "director": "John Carpenter",
+          "country": "US",
+          "recognition": "Reappraised as a horror-sci-fi masterpiece; Criterion canon."
+        },
+        {
+          "day": 96,
+          "title": "Children of Men",
+          "year": 2006,
+          "director": "Alfonso Cuarón",
+          "country": "UK/US",
+          "recognition": "3 Oscar noms; long-take legend."
+        },
+        {
+          "day": 97,
+          "title": "Arrival",
+          "year": 2016,
+          "director": "Denis Villeneuve",
+          "country": "US",
+          "recognition": "8 Oscar noms; modern thinking-person's sci-fi."
+        },
+        {
+          "day": 98,
+          "title": "Annihilation",
+          "year": 2018,
+          "director": "Alex Garland",
+          "country": "US",
+          "recognition": "Critically reappraised; underseen Garland."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Horror as Art",
+      "films": [
+        {
+          "day": 99,
+          "title": "Eyes Without a Face",
+          "year": 1960,
+          "director": "Georges Franju",
+          "country": "France",
+          "recognition": "Criterion canon; defined poetic horror."
+        },
+        {
+          "day": 100,
+          "title": "Rosemary's Baby",
+          "year": 1968,
+          "director": "Roman Polanski",
+          "country": "US",
+          "recognition": "AFI Top 10 thriller."
+        },
+        {
+          "day": 101,
+          "title": "The Exorcist",
+          "year": 1973,
+          "director": "William Friedkin",
+          "country": "US",
+          "recognition": "2 Oscars; first horror Best Picture nominee."
+        },
+        {
+          "day": 102,
+          "title": "Don't Look Now",
+          "year": 1973,
+          "director": "Nicolas Roeg",
+          "country": "UK",
+          "recognition": "BFI Top 10 British films."
+        },
+        {
+          "day": 103,
+          "title": "The Texas Chain Saw Massacre",
+          "year": 1974,
+          "director": "Tobe Hooper",
+          "country": "US",
+          "recognition": "MoMA permanent collection."
+        },
+        {
+          "day": 104,
+          "title": "Suspiria",
+          "year": 1977,
+          "director": "Dario Argento",
+          "country": "Italy",
+          "recognition": "The giallo apex; permanent cult-canon entry."
+        },
+        {
+          "day": 105,
+          "title": "Possession",
+          "year": 1981,
+          "director": "Andrzej Żuławski",
+          "country": "France/Germany",
+          "recognition": "Cannes Best Actress; recent restoration triumph."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Kieślowski & Eastern European Masters",
+      "films": [
+        {
+          "day": 106,
+          "title": "Ashes and Diamonds",
+          "year": 1958,
+          "director": "Andrzej Wajda",
+          "country": "Poland",
+          "recognition": "Foundational Polish Film School; FIPRESCI Venice 1959."
+        },
+        {
+          "day": 107,
+          "title": "Knife in the Water",
+          "year": 1962,
+          "director": "Roman Polanski",
+          "country": "Poland",
+          "recognition": "First Polish Best Foreign Oscar nominee."
+        },
+        {
+          "day": 108,
+          "title": "Closely Watched Trains",
+          "year": 1966,
+          "director": "Jiří Menzel",
+          "country": "Czechoslovakia",
+          "recognition": "Best Foreign Oscar 1968."
+        },
+        {
+          "day": 109,
+          "title": "Daisies",
+          "year": 1966,
+          "director": "Věra Chytilová",
+          "country": "Czechoslovakia",
+          "recognition": "Czech New Wave summit; feminist canon."
+        },
+        {
+          "day": 110,
+          "title": "The Cremator",
+          "year": 1969,
+          "director": "Juraj Herz",
+          "country": "Czechoslovakia",
+          "recognition": "Hidden gem; Eastern-bloc surrealist masterpiece."
+        },
+        {
+          "day": 111,
+          "title": "The Double Life of Véronique",
+          "year": 1991,
+          "director": "K. Kieślowski",
+          "country": "France/Poland",
+          "recognition": "Cannes Best Actress 1991."
+        },
+        {
+          "day": 112,
+          "title": "Three Colors: Red",
+          "year": 1994,
+          "director": "K. Kieślowski",
+          "country": "France",
+          "recognition": "The trilogy's apex; 3 Oscar nominations."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "New German Cinema",
+      "films": [
+        {
+          "day": 113,
+          "title": "Aguirre, the Wrath of God",
+          "year": 1972,
+          "director": "Werner Herzog",
+          "country": "West Germany",
+          "recognition": "Defining New German Cinema; BFI Top 100."
+        },
+        {
+          "day": 114,
+          "title": "Ali: Fear Eats the Soul",
+          "year": 1974,
+          "director": "R. W. Fassbinder",
+          "country": "West Germany",
+          "recognition": "Cannes FIPRESCI 1974."
+        },
+        {
+          "day": 115,
+          "title": "The Marriage of Maria Braun",
+          "year": 1979,
+          "director": "R. W. Fassbinder",
+          "country": "West Germany",
+          "recognition": "Berlin Silver Bear 1979."
+        },
+        {
+          "day": 116,
+          "title": "Fitzcarraldo",
+          "year": 1982,
+          "director": "Werner Herzog",
+          "country": "West Germany",
+          "recognition": "Cannes Best Director 1982."
+        },
+        {
+          "day": 117,
+          "title": "Paris, Texas",
+          "year": 1984,
+          "director": "Wim Wenders",
+          "country": "West Germany/France",
+          "recognition": "Palme d'Or 1984."
+        },
+        {
+          "day": 118,
+          "title": "Wings of Desire",
+          "year": 1987,
+          "director": "Wim Wenders",
+          "country": "West Germany",
+          "recognition": "Cannes Best Director 1987."
+        },
+        {
+          "day": 119,
+          "title": "The Lives of Others",
+          "year": 2006,
+          "director": "F. H. von Donnersmarck",
+          "country": "Germany",
+          "recognition": "Best Foreign Oscar 2007."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Spike Lee & American Independents",
+      "films": [
+        {
+          "day": 120,
+          "title": "Stranger Than Paradise",
+          "year": 1984,
+          "director": "Jim Jarmusch",
+          "country": "US",
+          "recognition": "Caméra d'Or Cannes 1984."
+        },
+        {
+          "day": 121,
+          "title": "She's Gotta Have It",
+          "year": 1986,
+          "director": "Spike Lee",
+          "country": "US",
+          "recognition": "National Film Registry; Lee's breakthrough."
+        },
+        {
+          "day": 122,
+          "title": "Eraserhead",
+          "year": 1977,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "National Film Registry; midnight-movie defining text."
+        },
+        {
+          "day": 123,
+          "title": "Do the Right Thing",
+          "year": 1989,
+          "director": "Spike Lee",
+          "country": "US",
+          "recognition": "AFI Top 100; National Film Registry."
+        },
+        {
+          "day": 124,
+          "title": "Sex, Lies, and Videotape",
+          "year": 1989,
+          "director": "Steven Soderbergh",
+          "country": "US",
+          "recognition": "Palme d'Or 1989; defined 90s indie."
+        },
+        {
+          "day": 125,
+          "title": "Malcolm X",
+          "year": 1992,
+          "director": "Spike Lee",
+          "country": "US",
+          "recognition": "National Film Registry."
+        },
+        {
+          "day": 126,
+          "title": "25th Hour",
+          "year": 2002,
+          "director": "Spike Lee",
+          "country": "US",
+          "recognition": "Underrated post-9/11 NYC masterpiece."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Lynch's Dreamscapes",
+      "films": [
+        {
+          "day": 127,
+          "title": "The Elephant Man",
+          "year": 1980,
+          "director": "David Lynch",
+          "country": "US/UK",
+          "recognition": "8 Oscar noms; Lynch's most accessible."
+        },
+        {
+          "day": 128,
+          "title": "Blue Velvet",
+          "year": 1986,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "AFI Top 100 mystery; S&S list regular."
+        },
+        {
+          "day": 129,
+          "title": "Wild at Heart",
+          "year": 1990,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "Palme d'Or 1990."
+        },
+        {
+          "day": 130,
+          "title": "Twin Peaks: Fire Walk with Me",
+          "year": 1992,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "Reappraised cult masterpiece."
+        },
+        {
+          "day": 131,
+          "title": "Lost Highway",
+          "year": 1997,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "Lynch's noir nightmare; Criterion canon."
+        },
+        {
+          "day": 132,
+          "title": "Mulholland Drive",
+          "year": 2001,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "S&S Top 10 (2022) — highest-ranking 21st-century film."
+        },
+        {
+          "day": 133,
+          "title": "Inland Empire",
+          "year": 2006,
+          "director": "David Lynch",
+          "country": "US",
+          "recognition": "Lynch's final feature; recently rediscovered on streaming."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Hong Kong & Wong Kar-wai",
+      "films": [
+        {
+          "day": 134,
+          "title": "A Better Tomorrow",
+          "year": 1986,
+          "director": "John Woo",
+          "country": "HK",
+          "recognition": "Defined heroic-bloodshed; HKFA Best Picture."
+        },
+        {
+          "day": 135,
+          "title": "The Killer",
+          "year": 1989,
+          "director": "John Woo",
+          "country": "HK",
+          "recognition": "The action-cinema landmark."
+        },
+        {
+          "day": 136,
+          "title": "Days of Being Wild",
+          "year": 1990,
+          "director": "Wong Kar-wai",
+          "country": "HK",
+          "recognition": "HKFA Best Picture & Director 1991."
+        },
+        {
+          "day": 137,
+          "title": "Hard Boiled",
+          "year": 1992,
+          "director": "John Woo",
+          "country": "HK",
+          "recognition": "AFI Top 25 action films."
+        },
+        {
+          "day": 138,
+          "title": "Chungking Express",
+          "year": 1994,
+          "director": "Wong Kar-wai",
+          "country": "HK",
+          "recognition": "HKFA Best Picture; defining 90s romance."
+        },
+        {
+          "day": 139,
+          "title": "Happy Together",
+          "year": 1997,
+          "director": "Wong Kar-wai",
+          "country": "HK",
+          "recognition": "Cannes Best Director 1997."
+        },
+        {
+          "day": 140,
+          "title": "In the Mood for Love",
+          "year": 2000,
+          "director": "Wong Kar-wai",
+          "country": "HK",
+          "recognition": "S&S #5 (2022); the consensus 21st-century masterpiece."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Contemporary Korean Cinema",
+      "films": [
+        {
+          "day": 141,
+          "title": "Memories of Murder",
+          "year": 2003,
+          "director": "Bong Joon-ho",
+          "country": "S. Korea",
+          "recognition": "Korean cinema's modern foundation."
+        },
+        {
+          "day": 142,
+          "title": "Oldboy",
+          "year": 2003,
+          "director": "Park Chan-wook",
+          "country": "S. Korea",
+          "recognition": "Cannes Grand Prix 2004."
+        },
+        {
+          "day": 143,
+          "title": "Mother",
+          "year": 2009,
+          "director": "Bong Joon-ho",
+          "country": "S. Korea",
+          "recognition": "NYFCC Best Foreign 2010."
+        },
+        {
+          "day": 144,
+          "title": "Poetry",
+          "year": 2010,
+          "director": "Lee Chang-dong",
+          "country": "S. Korea",
+          "recognition": "Cannes Best Screenplay 2010."
+        },
+        {
+          "day": 145,
+          "title": "The Handmaiden",
+          "year": 2016,
+          "director": "Park Chan-wook",
+          "country": "S. Korea",
+          "recognition": "BAFTA Best Foreign 2018."
+        },
+        {
+          "day": 146,
+          "title": "Burning",
+          "year": 2018,
+          "director": "Lee Chang-dong",
+          "country": "S. Korea",
+          "recognition": "Cannes FIPRESCI; first Korean film on AMPAS shortlist."
+        },
+        {
+          "day": 147,
+          "title": "Parasite",
+          "year": 2019,
+          "director": "Bong Joon-ho",
+          "country": "S. Korea",
+          "recognition": "Palme d'Or + Best Picture (a first)."
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Iranian New Wave",
+      "films": [
+        {
+          "day": 148,
+          "title": "The Color of Pomegranates",
+          "year": 1969,
+          "director": "Sergei Parajanov",
+          "country": "Armenia/USSR",
+          "recognition": "Singular visual poem; permanent cult-canon."
+        },
+        {
+          "day": 149,
+          "title": "Close-Up",
+          "year": 1990,
+          "director": "Abbas Kiarostami",
+          "country": "Iran",
+          "recognition": "S&S Top 50; consensus pick for greatest Iranian film."
+        },
+        {
+          "day": 150,
+          "title": "The White Balloon",
+          "year": 1995,
+          "director": "Jafar Panahi",
+          "country": "Iran",
+          "recognition": "Caméra d'Or 1995."
+        },
+        {
+          "day": 151,
+          "title": "Children of Heaven",
+          "year": 1997,
+          "director": "Majid Majidi",
+          "country": "Iran",
+          "recognition": "First Iranian Best Foreign Oscar nominee."
+        },
+        {
+          "day": 152,
+          "title": "Taste of Cherry",
+          "year": 1997,
+          "director": "Abbas Kiarostami",
+          "country": "Iran",
+          "recognition": "Palme d'Or 1997."
+        },
+        {
+          "day": 153,
+          "title": "The Wind Will Carry Us",
+          "year": 1999,
+          "director": "Abbas Kiarostami",
+          "country": "Iran",
+          "recognition": "Venice Grand Jury Prize 1999."
+        },
+        {
+          "day": 154,
+          "title": "A Separation",
+          "year": 2011,
+          "director": "Asghar Farhadi",
+          "country": "Iran",
+          "recognition": "Best Foreign Oscar + Berlin Golden Bear 2011."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Tarantino's Filmography",
+      "films": [
+        {
+          "day": 155,
+          "title": "Reservoir Dogs",
+          "year": 1992,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "Independent Spirit canon; the debut."
+        },
+        {
+          "day": 156,
+          "title": "Pulp Fiction",
+          "year": 1994,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "Palme d'Or 1994; AFI Top 100."
+        },
+        {
+          "day": 157,
+          "title": "Jackie Brown",
+          "year": 1997,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "Underseen; arguably his most mature film."
+        },
+        {
+          "day": 158,
+          "title": "Kill Bill: Vol. 1",
+          "year": 2003,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "Best of the Decade lists."
+        },
+        {
+          "day": 159,
+          "title": "Kill Bill: Vol. 2",
+          "year": 2004,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "National Board of Review Top 10."
+        },
+        {
+          "day": 160,
+          "title": "Inglourious Basterds",
+          "year": 2009,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "Cannes Best Actor (Waltz)."
+        },
+        {
+          "day": 161,
+          "title": "Once Upon a Time in Hollywood",
+          "year": 2019,
+          "director": "Quentin Tarantino",
+          "country": "US",
+          "recognition": "2 Oscars including Pitt; AFI Top 10 of year."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Coen Brothers",
+      "films": [
+        {
+          "day": 162,
+          "title": "Miller's Crossing",
+          "year": 1990,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "Routine inclusion in best-of-the-90s lists."
+        },
+        {
+          "day": 163,
+          "title": "Barton Fink",
+          "year": 1991,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "Palme d'Or 1991 (only film to also win Best Director and Actor at Cannes)."
+        },
+        {
+          "day": 164,
+          "title": "Fargo",
+          "year": 1996,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "2 Oscars; AFI Top 100."
+        },
+        {
+          "day": 165,
+          "title": "The Big Lebowski",
+          "year": 1998,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "National Film Registry; cultural phenomenon."
+        },
+        {
+          "day": 166,
+          "title": "No Country for Old Men",
+          "year": 2007,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "Best Picture 2008."
+        },
+        {
+          "day": 167,
+          "title": "A Serious Man",
+          "year": 2009,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "2 Oscar nominations including Best Picture."
+        },
+        {
+          "day": 168,
+          "title": "Inside Llewyn Davis",
+          "year": 2013,
+          "director": "Coen Brothers",
+          "country": "US",
+          "recognition": "Cannes Grand Prix 2013."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Animation as High Art",
+      "films": [
+        {
+          "day": 169,
+          "title": "Akira",
+          "year": 1988,
+          "director": "Katsuhiro Otomo",
+          "country": "Japan",
+          "recognition": "The anime watershed; permanent canon."
+        },
+        {
+          "day": 170,
+          "title": "Grave of the Fireflies",
+          "year": 1988,
+          "director": "Isao Takahata",
+          "country": "Japan",
+          "recognition": "Routinely cited as one of greatest war films."
+        },
+        {
+          "day": 171,
+          "title": "Princess Mononoke",
+          "year": 1997,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "Japan Academy Best Picture; first Ghibli to break globally."
+        },
+        {
+          "day": 172,
+          "title": "Perfect Blue",
+          "year": 1997,
+          "director": "Satoshi Kon",
+          "country": "Japan",
+          "recognition": "Influenced Aronofsky, Nolan; cult masterpiece."
+        },
+        {
+          "day": 173,
+          "title": "Spirited Away",
+          "year": 2001,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "Best Animated Feature Oscar + Berlin Golden Bear (a first)."
+        },
+        {
+          "day": 174,
+          "title": "Persepolis",
+          "year": 2007,
+          "director": "Marjane Satrapi/Vincent Paronnaud",
+          "country": "France",
+          "recognition": "Cannes Jury Prize 2007."
+        },
+        {
+          "day": 175,
+          "title": "Waltz with Bashir",
+          "year": 2008,
+          "director": "Ari Folman",
+          "country": "Israel",
+          "recognition": "Golden Globe Best Foreign 2009."
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Studio Ghibli Deep Cuts",
+      "films": [
+        {
+          "day": 176,
+          "title": "Nausicaä of the Valley of the Wind",
+          "year": 1984,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "The pre-Ghibli Ghibli; foundational eco-fable."
+        },
+        {
+          "day": 177,
+          "title": "My Neighbor Totoro",
+          "year": 1988,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "Mainichi Film Award; Japan's national film."
+        },
+        {
+          "day": 178,
+          "title": "Only Yesterday",
+          "year": 1991,
+          "director": "Isao Takahata",
+          "country": "Japan",
+          "recognition": "Long unreleased in West; rediscovered classic."
+        },
+        {
+          "day": 179,
+          "title": "Porco Rosso",
+          "year": 1992,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "Japan Academy Best Animation."
+        },
+        {
+          "day": 180,
+          "title": "Pom Poko",
+          "year": 1994,
+          "director": "Isao Takahata",
+          "country": "Japan",
+          "recognition": "Japan's Oscar submission; ecological satire."
+        },
+        {
+          "day": 181,
+          "title": "Howl's Moving Castle",
+          "year": 2004,
+          "director": "Hayao Miyazaki",
+          "country": "Japan",
+          "recognition": "Venice Osella Award; Oscar nominee."
+        },
+        {
+          "day": 182,
+          "title": "The Tale of the Princess Kaguya",
+          "year": 2013,
+          "director": "Isao Takahata",
+          "country": "Japan",
+          "recognition": "Oscar nominee; final Takahata."
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Italian Modernism (Fellini, Antonioni, Visconti)",
+      "films": [
+        {
+          "day": 183,
+          "title": "Nights of Cabiria",
+          "year": 1957,
+          "director": "Federico Fellini",
+          "country": "Italy",
+          "recognition": "Best Foreign Oscar 1958."
+        },
+        {
+          "day": 184,
+          "title": "L'Avventura",
+          "year": 1960,
+          "director": "Michelangelo Antonioni",
+          "country": "Italy",
+          "recognition": "Cannes Jury Prize 1960; defined modernist cinema."
+        },
+        {
+          "day": 185,
+          "title": "La Notte",
+          "year": 1961,
+          "director": "Michelangelo Antonioni",
+          "country": "Italy",
+          "recognition": "Berlin Golden Bear 1961."
+        },
+        {
+          "day": 186,
+          "title": "8½",
+          "year": 1963,
+          "director": "Federico Fellini",
+          "country": "Italy",
+          "recognition": "S&S Top 10 perennial; Best Foreign Oscar."
+        },
+        {
+          "day": 187,
+          "title": "The Leopard",
+          "year": 1963,
+          "director": "Luchino Visconti",
+          "country": "Italy",
+          "recognition": "Palme d'Or 1963."
+        },
+        {
+          "day": 188,
+          "title": "The Conformist",
+          "year": 1970,
+          "director": "Bernardo Bertolucci",
+          "country": "Italy",
+          "recognition": "Influenced *Godfather*, Coppola, Scorsese cited it constantly."
+        },
+        {
+          "day": 189,
+          "title": "Amarcord",
+          "year": 1973,
+          "director": "Federico Fellini",
+          "country": "Italy",
+          "recognition": "Best Foreign Oscar 1975."
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "title": "French Auteurs Beyond the New Wave",
+      "films": [
+        {
+          "day": 190,
+          "title": "A Man Escaped",
+          "year": 1956,
+          "director": "Robert Bresson",
+          "country": "France",
+          "recognition": "Cannes Best Director 1957."
+        },
+        {
+          "day": 191,
+          "title": "Pickpocket",
+          "year": 1959,
+          "director": "Robert Bresson",
+          "country": "France",
+          "recognition": "Bresson canon; cited by Schrader as life-changing."
+        },
+        {
+          "day": 192,
+          "title": "Au Hasard Balthazar",
+          "year": 1966,
+          "director": "Robert Bresson",
+          "country": "France",
+          "recognition": "Venice OCIC Award; Godard called it \"the world in 90 minutes.\""
+        },
+        {
+          "day": 193,
+          "title": "The Mother and the Whore",
+          "year": 1973,
+          "director": "Jean Eustache",
+          "country": "France",
+          "recognition": "Cannes Grand Prize 1973; recently restored to canon."
+        },
+        {
+          "day": 194,
+          "title": "Beau Travail",
+          "year": 1999,
+          "director": "Claire Denis",
+          "country": "France",
+          "recognition": "S&S #7 (2022)."
+        },
+        {
+          "day": 195,
+          "title": "Caché (Hidden)",
+          "year": 2005,
+          "director": "Michael Haneke",
+          "country": "France/Austria",
+          "recognition": "Cannes Best Director 2005."
+        },
+        {
+          "day": 196,
+          "title": "Amour",
+          "year": 2012,
+          "director": "Michael Haneke",
+          "country": "France/Austria",
+          "recognition": "Palme d'Or + Best Foreign Oscar."
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "title": "Documentaries That Changed the Form",
+      "films": [
+        {
+          "day": 197,
+          "title": "Man with a Movie Camera",
+          "year": 1929,
+          "director": "Dziga Vertov",
+          "country": "USSR",
+          "recognition": "S&S Top 10 (2012, 2022) — greatest documentary ever polled."
+        },
+        {
+          "day": 198,
+          "title": "F for Fake",
+          "year": 1973,
+          "director": "Orson Welles",
+          "country": "France/Iran",
+          "recognition": "The essay-film prototype."
+        },
+        {
+          "day": 199,
+          "title": "Sans Soleil",
+          "year": 1983,
+          "director": "Chris Marker",
+          "country": "France",
+          "recognition": "S&S list regular; the essay-film masterpiece."
+        },
+        {
+          "day": 200,
+          "title": "Shoah",
+          "year": 1985,
+          "director": "Claude Lanzmann",
+          "country": "France",
+          "recognition": "9.5-hour Holocaust documentary; routinely cited as cinema's most important documentary."
+        },
+        {
+          "day": 201,
+          "title": "Hoop Dreams",
+          "year": 1994,
+          "director": "Steve James",
+          "country": "US",
+          "recognition": "National Film Registry; reframed the documentary feature."
+        },
+        {
+          "day": 202,
+          "title": "Grizzly Man",
+          "year": 2005,
+          "director": "Werner Herzog",
+          "country": "US",
+          "recognition": "NSFC Best Documentary 2006."
+        },
+        {
+          "day": 203,
+          "title": "The Act of Killing",
+          "year": 2012,
+          "director": "Joshua Oppenheimer",
+          "country": "Denmark",
+          "recognition": "BAFTA Best Documentary; reshaped nonfiction."
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Spielberg's Range",
+      "films": [
+        {
+          "day": 204,
+          "title": "Jaws",
+          "year": 1975,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "AFI Top 100; the modern blockbuster."
+        },
+        {
+          "day": 205,
+          "title": "Close Encounters of the Third Kind",
+          "year": 1977,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "AFI Top 10 sci-fi; National Film Registry."
+        },
+        {
+          "day": 206,
+          "title": "Raiders of the Lost Ark",
+          "year": 1981,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "5 Oscars; AFI Top 100."
+        },
+        {
+          "day": 207,
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "AFI Top 25; 4 Oscars."
+        },
+        {
+          "day": 208,
+          "title": "Schindler's List",
+          "year": 1993,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "Best Picture 1994; AFI Top 10."
+        },
+        {
+          "day": 209,
+          "title": "Saving Private Ryan",
+          "year": 1998,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "5 Oscars including Best Director."
+        },
+        {
+          "day": 210,
+          "title": "Munich",
+          "year": 2005,
+          "director": "Steven Spielberg",
+          "country": "US",
+          "recognition": "5 Oscar noms; mature-Spielberg high point."
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "Latin American Masters",
+      "films": [
+        {
+          "day": 211,
+          "title": "The Holy Mountain",
+          "year": 1973,
+          "director": "Alejandro Jodorowsky",
+          "country": "Mexico/Chile",
+          "recognition": "Permanent midnight-movie canon."
+        },
+        {
+          "day": 212,
+          "title": "Y Tu Mamá También",
+          "year": 2001,
+          "director": "Alfonso Cuarón",
+          "country": "Mexico",
+          "recognition": "Venice Best Screenplay 2001."
+        },
+        {
+          "day": 213,
+          "title": "City of God",
+          "year": 2002,
+          "director": "Fernando Meirelles",
+          "country": "Brazil",
+          "recognition": "4 Oscar noms."
+        },
+        {
+          "day": 214,
+          "title": "The Motorcycle Diaries",
+          "year": 2004,
+          "director": "Walter Salles",
+          "country": "Brazil/Argentina",
+          "recognition": "Best Original Song Oscar; Cannes premiere."
+        },
+        {
+          "day": 215,
+          "title": "Pan's Labyrinth",
+          "year": 2006,
+          "director": "Guillermo del Toro",
+          "country": "Mexico",
+          "recognition": "3 Oscars."
+        },
+        {
+          "day": 216,
+          "title": "Embrace of the Serpent",
+          "year": 2015,
+          "director": "Ciro Guerra",
+          "country": "Colombia",
+          "recognition": "Cannes Directors' Fortnight Top Prize; Oscar nominee."
+        },
+        {
+          "day": 217,
+          "title": "Roma",
+          "year": 2018,
+          "director": "Alfonso Cuarón",
+          "country": "Mexico",
+          "recognition": "Venice Golden Lion + 3 Oscars."
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "title": "African Cinema",
+      "films": [
+        {
+          "day": 218,
+          "title": "Black Girl",
+          "year": 1966,
+          "director": "Ousmane Sembène",
+          "country": "Senegal",
+          "recognition": "The first sub-Saharan African feature; Tanit d'Or Carthage."
+        },
+        {
+          "day": 219,
+          "title": "Touki Bouki",
+          "year": 1973,
+          "director": "Djibril Diop Mambéty",
+          "country": "Senegal",
+          "recognition": "Cannes International Critics' Award; Sight & Sound list regular."
+        },
+        {
+          "day": 220,
+          "title": "Yeelen",
+          "year": 1987,
+          "director": "Souleymane Cissé",
+          "country": "Mali",
+          "recognition": "Cannes Jury Prize 1987."
+        },
+        {
+          "day": 221,
+          "title": "Daughters of the Dust",
+          "year": 1991,
+          "director": "Julie Dash",
+          "country": "US",
+          "recognition": "National Film Registry; first feature by an African-American woman to get wide US release."
+        },
+        {
+          "day": 222,
+          "title": "Tsotsi",
+          "year": 2005,
+          "director": "Gavin Hood",
+          "country": "South Africa",
+          "recognition": "Best Foreign Oscar 2006."
+        },
+        {
+          "day": 223,
+          "title": "Timbuktu",
+          "year": 2014,
+          "director": "Abderrahmane Sissako",
+          "country": "Mauritania",
+          "recognition": "Cannes Ecumenical Jury Prize 2014."
+        },
+        {
+          "day": 224,
+          "title": "Atlantics",
+          "year": 2019,
+          "director": "Mati Diop",
+          "country": "Senegal",
+          "recognition": "Cannes Grand Prix 2019."
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "title": "Indian Cinema (Beyond Bollywood)",
+      "films": [
+        {
+          "day": 225,
+          "title": "Pather Panchali",
+          "year": 1955,
+          "director": "Satyajit Ray",
+          "country": "India",
+          "recognition": "Cannes Best Human Document 1956; opened world cinema to India."
+        },
+        {
+          "day": 226,
+          "title": "The Music Room",
+          "year": 1958,
+          "director": "Satyajit Ray",
+          "country": "India",
+          "recognition": "Locarno premiere; Ray's most painterly film."
+        },
+        {
+          "day": 227,
+          "title": "The Cloud-Capped Star",
+          "year": 1960,
+          "director": "Ritwik Ghatak",
+          "country": "India",
+          "recognition": "Often cited alongside Ray as India's other master."
+        },
+        {
+          "day": 228,
+          "title": "Devi",
+          "year": 1960,
+          "director": "Satyajit Ray",
+          "country": "India",
+          "recognition": "Selznick Golden Laurel; suppressed at home for years."
+        },
+        {
+          "day": 229,
+          "title": "Charulata",
+          "year": 1964,
+          "director": "Satyajit Ray",
+          "country": "India",
+          "recognition": "Berlin Silver Bear 1965."
+        },
+        {
+          "day": 230,
+          "title": "Salaam Bombay!",
+          "year": 1988,
+          "director": "Mira Nair",
+          "country": "India",
+          "recognition": "Caméra d'Or Cannes 1988; Oscar nominee."
+        },
+        {
+          "day": 231,
+          "title": "RRR",
+          "year": 2022,
+          "director": "S. S. Rajamouli",
+          "country": "India",
+          "recognition": "Best Original Song Oscar 2023; global phenomenon."
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "title": "Scorsese (Beyond New Hollywood)",
+      "films": [
+        {
+          "day": 232,
+          "title": "Raging Bull",
+          "year": 1980,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "AFI Top 25; Best Actor Oscar (De Niro)."
+        },
+        {
+          "day": 233,
+          "title": "The Last Temptation of Christ",
+          "year": 1988,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "Venice premiere; Best Director Oscar nomination."
+        },
+        {
+          "day": 234,
+          "title": "Goodfellas",
+          "year": 1990,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "AFI Top 100; National Film Registry."
+        },
+        {
+          "day": 235,
+          "title": "The Age of Innocence",
+          "year": 1993,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "Best Costume Design Oscar."
+        },
+        {
+          "day": 236,
+          "title": "Casino",
+          "year": 1995,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "Best Actress nom (Stone); routinely on Scorsese top-5 lists."
+        },
+        {
+          "day": 237,
+          "title": "Silence",
+          "year": 2016,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "Cinematography Oscar nom; Scorsese's spiritual epic."
+        },
+        {
+          "day": 238,
+          "title": "The Irishman",
+          "year": 2019,
+          "director": "Martin Scorsese",
+          "country": "US",
+          "recognition": "10 Oscar nominations including Best Picture."
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "title": "PT Anderson, Linklater, Soderbergh",
+      "films": [
+        {
+          "day": 239,
+          "title": "Out of Sight",
+          "year": 1998,
+          "director": "Steven Soderbergh",
+          "country": "US",
+          "recognition": "2 Oscar noms; AFI Top 10 mystery."
+        },
+        {
+          "day": 240,
+          "title": "Magnolia",
+          "year": 1999,
+          "director": "Paul Thomas Anderson",
+          "country": "US",
+          "recognition": "Berlin Golden Bear 2000."
+        },
+        {
+          "day": 241,
+          "title": "Punch-Drunk Love",
+          "year": 2002,
+          "director": "PTA",
+          "country": "US",
+          "recognition": "Cannes Best Director 2002."
+        },
+        {
+          "day": 242,
+          "title": "Before Sunset",
+          "year": 2004,
+          "director": "Richard Linklater",
+          "country": "US/France",
+          "recognition": "Oscar nom Best Adapted Screenplay."
+        },
+        {
+          "day": 243,
+          "title": "There Will Be Blood",
+          "year": 2007,
+          "director": "PTA",
+          "country": "US",
+          "recognition": "2 Oscars including Day-Lewis Best Actor; AFI Top 10 of year."
+        },
+        {
+          "day": 244,
+          "title": "The Master",
+          "year": 2012,
+          "director": "PTA",
+          "country": "US",
+          "recognition": "Venice Silver Lion + Volpi Cup (acting trio)."
+        },
+        {
+          "day": 245,
+          "title": "Boyhood",
+          "year": 2014,
+          "director": "Richard Linklater",
+          "country": "US",
+          "recognition": "6 Oscar noms; Berlin Silver Bear."
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "title": "Crime, Heist & The Underworld",
+      "films": [
+        {
+          "day": 246,
+          "title": "Rififi",
+          "year": 1955,
+          "director": "Jules Dassin",
+          "country": "France",
+          "recognition": "Cannes Best Director 1955; defined heist cinema."
+        },
+        {
+          "day": 247,
+          "title": "Le Cercle Rouge",
+          "year": 1970,
+          "director": "Jean-Pierre Melville",
+          "country": "France",
+          "recognition": "Melville's heist masterpiece; Criterion canon."
+        },
+        {
+          "day": 248,
+          "title": "The Friends of Eddie Coyle",
+          "year": 1973,
+          "director": "Peter Yates",
+          "country": "US",
+          "recognition": "Hidden gem; Mitchum's most underrated performance."
+        },
+        {
+          "day": 249,
+          "title": "The Long Good Friday",
+          "year": 1980,
+          "director": "John Mackenzie",
+          "country": "UK",
+          "recognition": "BFI Top 100 British films."
+        },
+        {
+          "day": 250,
+          "title": "Thief",
+          "year": 1981,
+          "director": "Michael Mann",
+          "country": "US",
+          "recognition": "Mann's debut; defined his visual grammar."
+        },
+        {
+          "day": 251,
+          "title": "Heat",
+          "year": 1995,
+          "director": "Michael Mann",
+          "country": "US",
+          "recognition": "AFI Top 10 mystery; canonical De Niro–Pacino face-off."
+        },
+        {
+          "day": 252,
+          "title": "Bound",
+          "year": 1996,
+          "director": "Wachowskis",
+          "country": "US",
+          "recognition": "Underseen neo-noir debut; reappraised classic."
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "title": "Visionary 21st-Century Auteurs",
+      "films": [
+        {
+          "day": 253,
+          "title": "Lost in Translation",
+          "year": 2003,
+          "director": "Sofia Coppola",
+          "country": "US/Japan",
+          "recognition": "Best Original Screenplay Oscar."
+        },
+        {
+          "day": 254,
+          "title": "Tropical Malady",
+          "year": 2004,
+          "director": "Apichatpong Weerasethakul",
+          "country": "Thailand",
+          "recognition": "Cannes Jury Prize 2004."
+        },
+        {
+          "day": 255,
+          "title": "Eternal Sunshine of the Spotless Mind",
+          "year": 2004,
+          "director": "Michel Gondry",
+          "country": "US",
+          "recognition": "Best Original Screenplay Oscar."
+        },
+        {
+          "day": 256,
+          "title": "Synecdoche, New York",
+          "year": 2008,
+          "director": "Charlie Kaufman",
+          "country": "US",
+          "recognition": "Roger Ebert called it the best film of its decade."
+        },
+        {
+          "day": 257,
+          "title": "Uncle Boonmee Who Can Recall His Past Lives",
+          "year": 2010,
+          "director": "Apichatpong Weerasethakul",
+          "country": "Thailand",
+          "recognition": "Palme d'Or 2010."
+        },
+        {
+          "day": 258,
+          "title": "The Tree of Life",
+          "year": 2011,
+          "director": "Terrence Malick",
+          "country": "US",
+          "recognition": "Palme d'Or 2011."
+        },
+        {
+          "day": 259,
+          "title": "Phantom Thread",
+          "year": 2017,
+          "director": "Paul Thomas Anderson",
+          "country": "US",
+          "recognition": "Best Costume Design Oscar; 6 Oscar nominations."
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Wes Anderson, Lanthimos, Gerwig",
+      "films": [
+        {
+          "day": 260,
+          "title": "Rushmore",
+          "year": 1998,
+          "director": "Wes Anderson",
+          "country": "US",
+          "recognition": "Independent Spirit Best Director; Anderson's breakthrough."
+        },
+        {
+          "day": 261,
+          "title": "The Royal Tenenbaums",
+          "year": 2001,
+          "director": "Wes Anderson",
+          "country": "US",
+          "recognition": "Oscar nom Best Original Screenplay."
+        },
+        {
+          "day": 262,
+          "title": "Dogtooth",
+          "year": 2009,
+          "director": "Yorgos Lanthimos",
+          "country": "Greece",
+          "recognition": "Cannes Un Certain Regard winner; Oscar Foreign nom."
+        },
+        {
+          "day": 263,
+          "title": "The Grand Budapest Hotel",
+          "year": 2014,
+          "director": "Wes Anderson",
+          "country": "US",
+          "recognition": "4 Oscars + Berlin Grand Jury Prize."
+        },
+        {
+          "day": 264,
+          "title": "The Lobster",
+          "year": 2015,
+          "director": "Yorgos Lanthimos",
+          "country": "Greece/UK",
+          "recognition": "Cannes Jury Prize 2015."
+        },
+        {
+          "day": 265,
+          "title": "Lady Bird",
+          "year": 2017,
+          "director": "Greta Gerwig",
+          "country": "US",
+          "recognition": "99% RT; 5 Oscar noms."
+        },
+        {
+          "day": 266,
+          "title": "Poor Things",
+          "year": 2023,
+          "director": "Yorgos Lanthimos",
+          "country": "UK",
+          "recognition": "Venice Golden Lion + 4 Oscars."
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "title": "2010s Modern Masterpieces",
+      "films": [
+        {
+          "day": 267,
+          "title": "The Social Network",
+          "year": 2010,
+          "director": "David Fincher",
+          "country": "US",
+          "recognition": "3 Oscars; routinely topping decade-best lists."
+        },
+        {
+          "day": 268,
+          "title": "Whiplash",
+          "year": 2014,
+          "director": "Damien Chazelle",
+          "country": "US",
+          "recognition": "3 Oscars including Simmons Supporting."
+        },
+        {
+          "day": 269,
+          "title": "Mad Max: Fury Road",
+          "year": 2015,
+          "director": "George Miller",
+          "country": "Australia",
+          "recognition": "6 Oscars; AFI Top 10."
+        },
+        {
+          "day": 270,
+          "title": "La La Land",
+          "year": 2016,
+          "director": "Damien Chazelle",
+          "country": "US",
+          "recognition": "Tied Oscar nomination record (14)."
+        },
+        {
+          "day": 271,
+          "title": "Moonlight",
+          "year": 2016,
+          "director": "Barry Jenkins",
+          "country": "US",
+          "recognition": "Best Picture 2017."
+        },
+        {
+          "day": 272,
+          "title": "Get Out",
+          "year": 2017,
+          "director": "Jordan Peele",
+          "country": "US",
+          "recognition": "Best Original Screenplay Oscar."
+        },
+        {
+          "day": 273,
+          "title": "Call Me by Your Name",
+          "year": 2017,
+          "director": "Luca Guadagnino",
+          "country": "Italy/US",
+          "recognition": "Best Adapted Screenplay Oscar."
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "title": "2020s So Far (The Great Recent)",
+      "films": [
+        {
+          "day": 274,
+          "title": "Petite Maman",
+          "year": 2021,
+          "director": "Céline Sciamma",
+          "country": "France",
+          "recognition": "Berlin premiere; consensus modern masterpiece."
+        },
+        {
+          "day": 275,
+          "title": "Drive My Car",
+          "year": 2021,
+          "director": "Ryusuke Hamaguchi",
+          "country": "Japan",
+          "recognition": "Cannes Best Screenplay + Best International Feature Oscar."
+        },
+        {
+          "day": 276,
+          "title": "Aftersun",
+          "year": 2022,
+          "director": "Charlotte Wells",
+          "country": "UK",
+          "recognition": "Cannes Critics' Week premiere; Oscar nom (Mescal)."
+        },
+        {
+          "day": 277,
+          "title": "Decision to Leave",
+          "year": 2022,
+          "director": "Park Chan-wook",
+          "country": "S. Korea",
+          "recognition": "Cannes Best Director 2022."
+        },
+        {
+          "day": 278,
+          "title": "Anatomy of a Fall",
+          "year": 2023,
+          "director": "Justine Triet",
+          "country": "France",
+          "recognition": "Palme d'Or + Best Original Screenplay Oscar."
+        },
+        {
+          "day": 279,
+          "title": "Past Lives",
+          "year": 2023,
+          "director": "Celine Song",
+          "country": "US/Korea",
+          "recognition": "2 Oscar noms; consensus 2023 #1 across many polls."
+        },
+        {
+          "day": 280,
+          "title": "The Zone of Interest",
+          "year": 2023,
+          "director": "Jonathan Glazer",
+          "country": "UK",
+          "recognition": "Cannes Grand Prix + Best International Feature Oscar."
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "title": "Genre Reinventions",
+      "films": [
+        {
+          "day": 281,
+          "title": "The Matrix",
+          "year": 1999,
+          "director": "Wachowskis",
+          "country": "US",
+          "recognition": "4 Oscars; AFI Top 10 sci-fi."
+        },
+        {
+          "day": 282,
+          "title": "Memento",
+          "year": 2000,
+          "director": "Christopher Nolan",
+          "country": "US",
+          "recognition": "2 Oscar noms; defined modern puzzle cinema."
+        },
+        {
+          "day": 283,
+          "title": "Donnie Darko",
+          "year": 2001,
+          "director": "Richard Kelly",
+          "country": "US",
+          "recognition": "Permanent cult-canon entry."
+        },
+        {
+          "day": 284,
+          "title": "The Prestige",
+          "year": 2006,
+          "director": "Christopher Nolan",
+          "country": "US",
+          "recognition": "2 Oscar noms."
+        },
+        {
+          "day": 285,
+          "title": "Drive",
+          "year": 2011,
+          "director": "Nicolas Winding Refn",
+          "country": "US",
+          "recognition": "Cannes Best Director 2011."
+        },
+        {
+          "day": 286,
+          "title": "Under the Skin",
+          "year": 2013,
+          "director": "Jonathan Glazer",
+          "country": "UK",
+          "recognition": "Numerous \"Best of Decade\" lists."
+        },
+        {
+          "day": 287,
+          "title": "Ex Machina",
+          "year": 2014,
+          "director": "Alex Garland",
+          "country": "UK",
+          "recognition": "Best Visual Effects Oscar."
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "title": "Mainland Chinese Cinema",
+      "films": [
+        {
+          "day": 288,
+          "title": "Spring in a Small Town",
+          "year": 1948,
+          "director": "Fei Mu",
+          "country": "China",
+          "recognition": "Often cited as the greatest Chinese film ever made."
+        },
+        {
+          "day": 289,
+          "title": "Raise the Red Lantern",
+          "year": 1991,
+          "director": "Zhang Yimou",
+          "country": "China",
+          "recognition": "Venice Silver Lion 1991."
+        },
+        {
+          "day": 290,
+          "title": "Farewell My Concubine",
+          "year": 1993,
+          "director": "Chen Kaige",
+          "country": "China",
+          "recognition": "Palme d'Or 1993."
+        },
+        {
+          "day": 291,
+          "title": "Hero",
+          "year": 2002,
+          "director": "Zhang Yimou",
+          "country": "China",
+          "recognition": "Best Foreign Oscar nom; Berlin Alfred Bauer Prize."
+        },
+        {
+          "day": 292,
+          "title": "Still Life",
+          "year": 2006,
+          "director": "Jia Zhangke",
+          "country": "China",
+          "recognition": "Venice Golden Lion 2006."
+        },
+        {
+          "day": 293,
+          "title": "A Touch of Sin",
+          "year": 2013,
+          "director": "Jia Zhangke",
+          "country": "China",
+          "recognition": "Cannes Best Screenplay 2013."
+        },
+        {
+          "day": 294,
+          "title": "Long Day's Journey into Night",
+          "year": 2018,
+          "director": "Bi Gan",
+          "country": "China",
+          "recognition": "Cannes Un Certain Regard premiere; final hour single-take 3D."
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Taiwanese Cinema",
+      "films": [
+        {
+          "day": 295,
+          "title": "A City of Sadness",
+          "year": 1989,
+          "director": "Hou Hsiao-hsien",
+          "country": "Taiwan",
+          "recognition": "Venice Golden Lion 1989."
+        },
+        {
+          "day": 296,
+          "title": "A Brighter Summer Day",
+          "year": 1991,
+          "director": "Edward Yang",
+          "country": "Taiwan",
+          "recognition": "S&S Top 100; Tokyo FIPRESCI Prize."
+        },
+        {
+          "day": 297,
+          "title": "Rebels of the Neon God",
+          "year": 1992,
+          "director": "Tsai Ming-liang",
+          "country": "Taiwan",
+          "recognition": "Tsai's debut; Tokyo Bronze."
+        },
+        {
+          "day": 298,
+          "title": "The Puppetmaster",
+          "year": 1993,
+          "director": "Hou Hsiao-hsien",
+          "country": "Taiwan",
+          "recognition": "Cannes Jury Prize 1993."
+        },
+        {
+          "day": 299,
+          "title": "Eat Drink Man Woman",
+          "year": 1994,
+          "director": "Ang Lee",
+          "country": "Taiwan",
+          "recognition": "Best Foreign Oscar nom."
+        },
+        {
+          "day": 300,
+          "title": "Yi Yi",
+          "year": 2000,
+          "director": "Edward Yang",
+          "country": "Taiwan",
+          "recognition": "S&S Top 100; Cannes Best Director 2000."
+        },
+        {
+          "day": 301,
+          "title": "Goodbye, Dragon Inn",
+          "year": 2003,
+          "director": "Tsai Ming-liang",
+          "country": "Taiwan",
+          "recognition": "Venice FIPRESCI Prize."
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "title": "Modern Greek & Mediterranean",
+      "films": [
+        {
+          "day": 302,
+          "title": "Landscape in the Mist",
+          "year": 1988,
+          "director": "Theo Angelopoulos",
+          "country": "Greece",
+          "recognition": "Venice Silver Lion 1988."
+        },
+        {
+          "day": 303,
+          "title": "Eternity and a Day",
+          "year": 1998,
+          "director": "Theo Angelopoulos",
+          "country": "Greece",
+          "recognition": "Palme d'Or 1998."
+        },
+        {
+          "day": 304,
+          "title": "The Weeping Meadow",
+          "year": 2004,
+          "director": "Theo Angelopoulos",
+          "country": "Greece",
+          "recognition": "European Film Award nom."
+        },
+        {
+          "day": 305,
+          "title": "Honey",
+          "year": 2010,
+          "director": "Semih Kaplanoğlu",
+          "country": "Turkey",
+          "recognition": "Berlin Golden Bear 2010."
+        },
+        {
+          "day": 306,
+          "title": "Attenberg",
+          "year": 2010,
+          "director": "Athina Rachel Tsangari",
+          "country": "Greece",
+          "recognition": "Venice Best Actress 2010."
+        },
+        {
+          "day": 307,
+          "title": "Once Upon a Time in Anatolia",
+          "year": 2011,
+          "director": "Nuri Bilge Ceylan",
+          "country": "Turkey",
+          "recognition": "Cannes Grand Prix 2011."
+        },
+        {
+          "day": 308,
+          "title": "Winter Sleep",
+          "year": 2014,
+          "director": "Nuri Bilge Ceylan",
+          "country": "Turkey",
+          "recognition": "Palme d'Or 2014."
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Spain & Almodóvar",
+      "films": [
+        {
+          "day": 309,
+          "title": "The Spirit of the Beehive",
+          "year": 1973,
+          "director": "Víctor Erice",
+          "country": "Spain",
+          "recognition": "Often called the greatest Spanish film ever made."
+        },
+        {
+          "day": 310,
+          "title": "Cría Cuervos",
+          "year": 1976,
+          "director": "Carlos Saura",
+          "country": "Spain",
+          "recognition": "Cannes Special Jury Prize 1976."
+        },
+        {
+          "day": 311,
+          "title": "All About My Mother",
+          "year": 1999,
+          "director": "Pedro Almodóvar",
+          "country": "Spain",
+          "recognition": "Best Foreign Oscar 2000."
+        },
+        {
+          "day": 312,
+          "title": "Talk to Her",
+          "year": 2002,
+          "director": "Pedro Almodóvar",
+          "country": "Spain",
+          "recognition": "Best Original Screenplay Oscar."
+        },
+        {
+          "day": 313,
+          "title": "The Sea Inside",
+          "year": 2004,
+          "director": "Alejandro Amenábar",
+          "country": "Spain",
+          "recognition": "Best Foreign Oscar 2005."
+        },
+        {
+          "day": 314,
+          "title": "Volver",
+          "year": 2006,
+          "director": "Pedro Almodóvar",
+          "country": "Spain",
+          "recognition": "Cannes Best Screenplay + ensemble Best Actress."
+        },
+        {
+          "day": 315,
+          "title": "Pain and Glory",
+          "year": 2019,
+          "director": "Pedro Almodóvar",
+          "country": "Spain",
+          "recognition": "Cannes Best Actor (Banderas); Oscar noms."
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "title": "British Cinema",
+      "films": [
+        {
+          "day": 316,
+          "title": "Kes",
+          "year": 1969,
+          "director": "Ken Loach",
+          "country": "UK",
+          "recognition": "BFI Top 10 British films."
+        },
+        {
+          "day": 317,
+          "title": "Get Carter",
+          "year": 1971,
+          "director": "Mike Hodges",
+          "country": "UK",
+          "recognition": "BFI Top 100 British films."
+        },
+        {
+          "day": 318,
+          "title": "Withnail & I",
+          "year": 1987,
+          "director": "Bruce Robinson",
+          "country": "UK",
+          "recognition": "Permanent cult canon."
+        },
+        {
+          "day": 319,
+          "title": "The Long Day Closes",
+          "year": 1992,
+          "director": "Terence Davies",
+          "country": "UK",
+          "recognition": "Hidden gem; Davies's autobiographical masterpiece."
+        },
+        {
+          "day": 320,
+          "title": "Naked",
+          "year": 1993,
+          "director": "Mike Leigh",
+          "country": "UK",
+          "recognition": "Cannes Best Director + Best Actor 1993."
+        },
+        {
+          "day": 321,
+          "title": "Trainspotting",
+          "year": 1996,
+          "director": "Danny Boyle",
+          "country": "UK",
+          "recognition": "BFI Top 10 British films."
+        },
+        {
+          "day": 322,
+          "title": "Secrets & Lies",
+          "year": 1996,
+          "director": "Mike Leigh",
+          "country": "UK",
+          "recognition": "Palme d'Or 1996."
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "title": "War & Antiwar Cinema",
+      "films": [
+        {
+          "day": 323,
+          "title": "Grand Illusion",
+          "year": 1937,
+          "director": "Jean Renoir",
+          "country": "France",
+          "recognition": "First film nominated for Best Picture as a foreign film."
+        },
+        {
+          "day": 324,
+          "title": "The Bridge on the River Kwai",
+          "year": 1957,
+          "director": "David Lean",
+          "country": "UK",
+          "recognition": "7 Oscars including Best Picture."
+        },
+        {
+          "day": 325,
+          "title": "Lawrence of Arabia",
+          "year": 1962,
+          "director": "David Lean",
+          "country": "UK",
+          "recognition": "7 Oscars; AFI Top 10."
+        },
+        {
+          "day": 326,
+          "title": "Das Boot",
+          "year": 1981,
+          "director": "Wolfgang Petersen",
+          "country": "W. Germany",
+          "recognition": "6 Oscar noms — record for a non-English film at that time."
+        },
+        {
+          "day": 327,
+          "title": "Ran",
+          "year": 1985,
+          "director": "Akira Kurosawa",
+          "country": "Japan",
+          "recognition": "Best Costume Design Oscar; Kurosawa's late epic."
+        },
+        {
+          "day": 328,
+          "title": "Letters from Iwo Jima",
+          "year": 2006,
+          "director": "Clint Eastwood",
+          "country": "US",
+          "recognition": "Best Picture nominee + Best Foreign Globe."
+        },
+        {
+          "day": 329,
+          "title": "The Hurt Locker",
+          "year": 2008,
+          "director": "Kathryn Bigelow",
+          "country": "US",
+          "recognition": "Best Picture 2010 (first female Best Director)."
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "title": "World Cinema Hidden Gems",
+      "films": [
+        {
+          "day": 330,
+          "title": "The Wages of Fear",
+          "year": 1953,
+          "director": "Henri-Georges Clouzot",
+          "country": "France",
+          "recognition": "Palme d'Or + Berlin Golden Bear (a first)."
+        },
+        {
+          "day": 331,
+          "title": "Dersu Uzala",
+          "year": 1975,
+          "director": "Akira Kurosawa",
+          "country": "Japan/USSR",
+          "recognition": "Best Foreign Oscar 1976."
+        },
+        {
+          "day": 332,
+          "title": "The Hourglass Sanatorium",
+          "year": 1973,
+          "director": "Wojciech Has",
+          "country": "Poland",
+          "recognition": "Cannes Jury Prize 1973; surrealist masterwork."
+        },
+        {
+          "day": 333,
+          "title": "Tampopo",
+          "year": 1985,
+          "director": "Juzo Itami",
+          "country": "Japan",
+          "recognition": "Permanent cult-canon; the \"ramen Western.\""
+        },
+        {
+          "day": 334,
+          "title": "Sátántangó",
+          "year": 1994,
+          "director": "Béla Tarr",
+          "country": "Hungary",
+          "recognition": "Routinely cited as the greatest film of the 1990s; 7+ hours."
+        },
+        {
+          "day": 335,
+          "title": "Werckmeister Harmonies",
+          "year": 2000,
+          "director": "Béla Tarr",
+          "country": "Hungary",
+          "recognition": "S&S list regular; reissued 2023 to acclaim."
+        },
+        {
+          "day": 336,
+          "title": "Russian Ark",
+          "year": 2002,
+          "director": "Aleksandr Sokurov",
+          "country": "Russia",
+          "recognition": "Single 96-minute take through the Hermitage; Toronto premiere."
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "title": "Comedies That Endure",
+      "films": [
+        {
+          "day": 337,
+          "title": "City Lights",
+          "year": 1931,
+          "director": "Charlie Chaplin",
+          "country": "US",
+          "recognition": "AFI Top 15; S&S Top 50."
+        },
+        {
+          "day": 338,
+          "title": "Modern Times",
+          "year": 1936,
+          "director": "Charlie Chaplin",
+          "country": "US",
+          "recognition": "AFI Top 100; National Film Registry."
+        },
+        {
+          "day": 339,
+          "title": "M. Hulot's Holiday",
+          "year": 1953,
+          "director": "Jacques Tati",
+          "country": "France",
+          "recognition": "Cannes special prize 1953; Tati canon."
+        },
+        {
+          "day": 340,
+          "title": "Playtime",
+          "year": 1967,
+          "director": "Jacques Tati",
+          "country": "France",
+          "recognition": "S&S Top 50; restoration triumph."
+        },
+        {
+          "day": 341,
+          "title": "Monty Python and the Holy Grail",
+          "year": 1975,
+          "director": "Gilliam/Jones",
+          "country": "UK",
+          "recognition": "Permanent comedy canon."
+        },
+        {
+          "day": 342,
+          "title": "Annie Hall",
+          "year": 1977,
+          "director": "Woody Allen",
+          "country": "US",
+          "recognition": "Best Picture 1978; AFI Top 10 comedy."
+        },
+        {
+          "day": 343,
+          "title": "Groundhog Day",
+          "year": 1993,
+          "director": "Harold Ramis",
+          "country": "US",
+          "recognition": "National Film Registry."
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Romantic & Tragic Love Stories",
+      "films": [
+        {
+          "day": 344,
+          "title": "Brief Encounter",
+          "year": 1945,
+          "director": "David Lean",
+          "country": "UK",
+          "recognition": "BFI Top 5 British films."
+        },
+        {
+          "day": 345,
+          "title": "The Umbrellas of Cherbourg",
+          "year": 1964,
+          "director": "Jacques Demy",
+          "country": "France",
+          "recognition": "Palme d'Or 1964."
+        },
+        {
+          "day": 346,
+          "title": "A Room with a View",
+          "year": 1985,
+          "director": "James Ivory",
+          "country": "UK",
+          "recognition": "3 Oscars; Merchant-Ivory canon."
+        },
+        {
+          "day": 347,
+          "title": "Brokeback Mountain",
+          "year": 2005,
+          "director": "Ang Lee",
+          "country": "US",
+          "recognition": "Venice Golden Lion + 3 Oscars."
+        },
+        {
+          "day": 348,
+          "title": "Carol",
+          "year": 2015,
+          "director": "Todd Haynes",
+          "country": "US",
+          "recognition": "Cannes Best Actress 2015; 6 Oscar noms."
+        },
+        {
+          "day": 349,
+          "title": "Cold War",
+          "year": 2018,
+          "director": "Paweł Pawlikowski",
+          "country": "Poland",
+          "recognition": "Cannes Best Director 2018."
+        },
+        {
+          "day": 350,
+          "title": "Portrait of a Lady on Fire",
+          "year": 2019,
+          "director": "Céline Sciamma",
+          "country": "France",
+          "recognition": "Cannes Best Screenplay 2019."
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "title": "Most Acclaimed of 2024",
+      "films": [
+        {
+          "day": 351,
+          "title": "The Substance",
+          "year": 2024,
+          "director": "Coralie Fargeat",
+          "country": "France/UK",
+          "recognition": "Cannes Best Screenplay; 5 Oscar noms."
+        },
+        {
+          "day": 352,
+          "title": "Flow",
+          "year": 2024,
+          "director": "Gints Zilbalodis",
+          "country": "Latvia",
+          "recognition": "Best Animated Feature Oscar 2025 (first ever Latvian win)."
+        },
+        {
+          "day": 353,
+          "title": "Conclave",
+          "year": 2024,
+          "director": "Edward Berger",
+          "country": "UK/US",
+          "recognition": "Best Adapted Screenplay Oscar 2025."
+        },
+        {
+          "day": 354,
+          "title": "A Real Pain",
+          "year": 2024,
+          "director": "Jesse Eisenberg",
+          "country": "US",
+          "recognition": "Best Supporting Actor Oscar (Culkin) 2025."
+        },
+        {
+          "day": 355,
+          "title": "Nickel Boys",
+          "year": 2024,
+          "director": "RaMell Ross",
+          "country": "US",
+          "recognition": "Best Picture nominee; first-person POV throughout."
+        },
+        {
+          "day": 356,
+          "title": "The Brutalist",
+          "year": 2024,
+          "director": "Brady Corbet",
+          "country": "US/UK",
+          "recognition": "Venice Silver Lion + 3 Oscars."
+        },
+        {
+          "day": 357,
+          "title": "Anora",
+          "year": 2024,
+          "director": "Sean Baker",
+          "country": "US",
+          "recognition": "Palme d'Or 2024 + Best Picture 2025."
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "Most Acclaimed of 2025–2026",
+      "films": [
+        {
+          "day": 358,
+          "title": "It Was Just an Accident",
+          "year": 2025,
+          "director": "Jafar Panahi",
+          "country": "Iran",
+          "recognition": "Palme d'Or 2025."
+        },
+        {
+          "day": 359,
+          "title": "Sentimental Value",
+          "year": 2025,
+          "director": "Joachim Trier",
+          "country": "Norway",
+          "recognition": "Cannes Grand Prix 2025."
+        },
+        {
+          "day": 360,
+          "title": "The Secret Agent",
+          "year": 2025,
+          "director": "Kleber Mendonça Filho",
+          "country": "Brazil",
+          "recognition": "Cannes Best Director + Best Actor 2025."
+        },
+        {
+          "day": 361,
+          "title": "Sinners",
+          "year": 2025,
+          "director": "Ryan Coogler",
+          "country": "US",
+          "recognition": "#2 in IndieWire's 148-critic 2025 poll."
+        },
+        {
+          "day": 362,
+          "title": "Hamnet",
+          "year": 2025,
+          "director": "Chloé Zhao",
+          "country": "UK/US",
+          "recognition": "Major awards-season frontrunner; Toronto Audience Award."
+        },
+        {
+          "day": 363,
+          "title": "Marty Supreme",
+          "year": 2025,
+          "director": "Josh Safdie",
+          "country": "US",
+          "recognition": "Top of multiple year-end critics polls."
+        },
+        {
+          "day": 364,
+          "title": "One Battle After Another",
+          "year": 2025,
+          "director": "Paul Thomas Anderson",
+          "country": "US",
+          "recognition": "#1 in IndieWire's 148-critic 2025 poll; Best Director consensus."
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "title": "Bonus — 2026 First-Quarter Pick",
+      "films": [
+        {
+          "day": 365,
+          "title": "Two Prosecutors",
+          "year": 2026,
+          "director": "Sergei Loznitsa",
+          "country": "Ukraine/Germany",
+          "recognition": "Cannes Competition 2025; Rotten Tomatoes Critics Consensus calls it \"chilling… quiet, unsettling power.\" Loznitsa adapting a Soviet-era novel about totalitarian bureaucracy."
+        }
+      ]
+    }
+  ]
+}

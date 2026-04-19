@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!app.js
+!index.html
+!movies.json
+!styles.css
+!README.md
